@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student Parcel Portal | PPMS</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="Styles/student-portal.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header-bar text-white text-center">
+    <h4 class="mb-0">PERWIRA PARCEL MANAGEMENT SYSTEM</h4>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main-content container py-4">
+    <!-- Back Button -->
+    <div class="mb-4">
+      <a href="welcome.html" class="btn btn-outline-secondary">
+        <i class="fas fa-arrow-left me-2"></i> Back to Welcome Page
+      </a>
+    </div>
+
+    <!-- Intro -->
+    <div class="text-center mb-5">
+      <h2 class="text-danger fw-bold">🎓 Student Parcel Portal</h2>
+      <p class="text-muted">Track your parcels, check delivery status, and report issues all in one place.</p>
+    </div>
+
+    <!-- Option Cards -->
+    <div class="row g-4">
+      <!-- Track Parcel -->
+      <div class="col-md-6">
+        <div class="card option-card shadow h-100">
+          <div class="card-body text-center">
+            <i class="fas fa-barcode fa-3x text-danger mb-3"></i>
+            <h5 class="card-title">Track Your Parcel</h5>
+            <p class="card-text">Use your tracking number to find real-time parcel info.</p>
+            <a href="track_parcel.php" class="btn btn-outline-danger">Track Parcel</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Delivery Service -->
+      <div class="col-md-6">
+        <div class="card option-card shadow h-100">
+          <div class="card-body text-center">
+            <i class="fas fa-person-running fa-3x text-danger mb-3"></i>
+            <h5 class="card-title">Delivery Service</h5>
+            <p class="card-text">Need your parcel delivered to your room? Request our runner to bring it to you.</p>
+            <a href="request_delivery.php" class="btn btn-outline-danger">Request Delivery</a>
+          </div>
+        </div>
+      </div>
+
+
+
+      <!-- How to Track -->
+      <div class="col-md-6">
+        <div class="card option-card shadow h-100">
+          <div class="card-body text-center">
+            <i class="fas fa-search-location fa-3x text-danger mb-3"></i>
+            <h5 class="card-title">How to Track Parcel</h5>
+            <p class="card-text">New to the system? Learn how to find your parcel using your tracking number.</p>
+            <a href="how-to-track.html" class="btn btn-outline-danger">How It Works</a>
+          </div>
+        </div>
+      </div>
+
+      
+
+      <!-- Feedback -->
+      <div class="col-md-6">
+        <div class="card option-card shadow h-100">
+          <div class="card-body text-center">
+            <i class="fas fa-comment-dots fa-3x text-danger mb-3"></i>
+            <h5 class="card-title">Student Feedback</h5>
+            <p class="card-text">Share your feedback or suggestions to help us improve the parcel service.</p>
+            <a href="student-feedback.php" class="btn btn-outline-danger">Give Feedback</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer text-center">
+    © 2025 PPMS | Developed by Group11 Database<br>
+    Contact: ppms@gmail.com
+  </div>
+
+</body>
+</html>
